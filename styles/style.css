@@ -1,0 +1,366 @@
+@import url("https://fonts.googleapis.com/css2?family=BBH+Bartle&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Dancing+Script:wght@400..700&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Playwrite+GB+J+Guides:ital@0;1&family=Playwrite+IN+Guides&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Roboto:ital,wght@0,100..900;1,100..900&family=Savate:ital,wght@0,200..900;1,200..900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=BBH+Bartle&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Dancing+Script:wght@400..700&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Playwrite+GB+J+Guides:ital@0;1&family=Playwrite+IN+Guides&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Roboto:ital,wght@0,100..900;1,100..900&family=Savate:ital,wght@0,200..900;1,200..900&display=swap");
+/* Font styles*/
+/*** Titles: Playfair Display ***/
+/***Body: Montserrat***/
+/******Global styling***/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Montserrat", sans-serif;
+  list-style: none;
+  color: var(--texte);
+}
+:root {
+  --fond: #faf9f6;
+  --texte: #2c1b18;
+  --accent: #d4af37;
+}
+#navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 3rem;
+  background: none;
+  z-index: 1000;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  transition: all 0.5s ease-in;
+}
+
+#navbar.scrolled {
+  background-color: var(--texte);
+}
+.logo {
+  width: 90px;
+  height: 90px;
+  border-radius: 50px;
+}
+.burger-menu img {
+  width: 48px;
+  height: 48px;
+  opacity: 0;
+  visibility: hidden;
+}
+nav ul {
+  display: flex;
+}
+nav ul li {
+  display: flex;
+  margin: 0 1.7rem;
+}
+nav ul li > a {
+  color: var(--fond);
+  font-size: 1.1rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: all 0.5s ease-in;
+}
+nav ul li > a:hover {
+  color: var(--accent);
+}
+/*****Hero section styling*****/
+.hero-section {
+  background-image: url("/assets/images/background-coffee.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-left: 3rem;
+}
+h1 {
+  font-size: 2.5rem;
+  color: var(--accent);
+  font-family: "Playfair Display", serif;
+}
+
+.div-btn {
+  margin-top: 2rem;
+}
+.btn {
+  background-color: var(--accent);
+  padding: 1rem;
+  border: none;
+  border-radius: 4px;
+  color: var(--texte);
+  font-weight: 500;
+  transition: all 0.5s ease-in;
+  box-shadow: 0 6px 10px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+}
+.btn:hover {
+  background-color: var(--texte);
+  color: var(--accent);
+}
+/*****Nos Cafes section styling*****/
+h2 {
+  font-family: "playfair display", serif;
+  margin: 1.5rem 0;
+  text-align: center;
+}
+section {
+  background-color: var(--fond);
+  padding: 1rem 3rem;
+}
+
+.choix-cafes {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  gap: 50px;
+  margin: 2.5rem 0;
+}
+
+.box {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 300px;
+  height: auto;
+  border-radius: 4px;
+  border: solid 3px var(--texte);
+  transition: all 0.5s ease-in;
+  box-shadow: 0 6px 10px rgba(0, 0, 0, 0.1);
+  position: relative;
+  margin-bottom: 2rem;
+}
+.box:hover {
+  transform: translateY(-10px);
+}
+.box-text {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 1rem 0;
+}
+.box p {
+  text-align: center;
+  margin: 1rem;
+}
+.box h3 {
+  margin-bottom: 1rem;
+}
+.box img {
+  width: 100%;
+  height: auto;
+}
+.box .yellow-heart {
+  width: 40px;
+  height: 40px;
+  position: absolute;
+  top: 5px;
+  left: 5px;
+}
+/******Nos packs styling******/
+.nos-packs {
+  margin: 2rem 0;
+}
+.nos-packs h2 {
+  margin: 2rem 0;
+}
+.Packs {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  justify-content: center;
+  gap: 50px;
+}
+.pack-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: auto;
+  background-color: var(--fond);
+  border: solid 3px var(--texte);
+  border-radius: 4px;
+  padding: 1rem;
+  box-shadow: 0 6px 10px rgba(0, 0, 0, 0.1);
+  position: relative;
+}
+.pack-box h3 {
+  margin-bottom: 1rem;
+}
+.pack-box ul {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.pack-box ul li {
+  margin-bottom: 1rem;
+}
+.pack-box ul li::before {
+  content: "✓";
+  width: 20px;
+  height: 20px;
+  color: var(--accent);
+  font-weight: 700;
+  margin-right: 0.5rem;
+}
+.pack-box p {
+  text-align: center;
+}
+.pack-box .btn {
+  margin-top: 1rem;
+}
+.pack-box span {
+  font-weight: 700;
+  color: var(--accent);
+}
+.icon-premium {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+}
+/******Section contact styling******/
+.contact-section {
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+}
+.contact-section h2 {
+  margin-bottom: 2rem;
+}
+.contact-section p {
+  margin-bottom: 1.5rem;
+}
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+.contact-form form {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+.contact-form h3,
+.contact-infos h3 {
+  margin: 1.5rem 0;
+  color: var(--accent);
+  font-size: 1.4rem;
+  font-family: "Playfair Display", serif;
+}
+.contact-form form input {
+  margin-bottom: 1rem;
+  outline: none;
+  border: none;
+  border-bottom: solid 2px var(--texte);
+  padding: 0.7rem;
+  color: var(--texte);
+}
+.contact-form form label {
+  color: var(--texte);
+  font-weight: 500;
+  margin-bottom: 0.7rem;
+}
+.contact-form form textarea {
+  height: 150px;
+  border: solid 2px var(--texte);
+  border-radius: 4px;
+  padding: 1rem 0.7rem;
+}
+.contact-form form button {
+  margin-top: 1.5rem;
+}
+/******Contact infos styling*******/
+.contact-infos {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 2rem 0;
+}
+.infos-location {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+.span-infos {
+  margin-bottom: 1rem;
+  font-size: 1.2rem;
+  font-weight: 500;
+}
+/******Footer styling******/
+footer {
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  background-color: var(--texte);
+  padding: 2rem 0;
+  gap: 50px;
+}
+footer p,
+.social-media ul li a {
+  color: var(--fond);
+  transition: all 0.5s ease-in;
+}
+.social-media ul li a:hover {
+  color: var(--accent);
+}
+.social-media ul li {
+  margin: 1.5rem 0;
+}
+.social-media ul li a {
+  text-decoration: none;
+}
+.social-media ul li a > i {
+  color: var(--accent);
+  width: 35px;
+  height: 35px;
+  margin-right: 0.5rem;
+}
+.footer-logo {
+  color: var(--accent);
+  font-family: "Playfair Display", serif;
+}
+/******Responsive Design******/
+@media screen and (max-width: 768px) {
+  h1 {
+    font-size: 1.8rem;
+  }
+  nav ul {
+    display: none;
+  }
+  .burger-menu {
+    z-index: 100;
+  }
+  .burger-menu img {
+    opacity: 1;
+    visibility: visible;
+    transition: all 0.5s ease-in;
+  }
+  .navLinks.active {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    width: 250px;
+    background-color: rgba(44, 27, 24, 0.8);
+    position: absolute;
+    top: 0;
+    right: 0;
+    transform: translateY(-10px);
+    z-index: 0;
+  }
+  .navLinks.active ul {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 10rem 0;
+  }
+  .navLinks.active ul li {
+    margin: 1.5rem 0;
+  }
+}

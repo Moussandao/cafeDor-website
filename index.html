@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Café D'or</title>
+    <link rel="stylesheet" href="styles/style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-----Header------->
+    <header id="navbar">
+      <img
+        src="assets/images/Brown  Cafe Logo.png"
+        alt="logo du cafe"
+        class="logo"
+      />
+      <nav class="navLinks">
+        <ul>
+          <li><a href="#hero-section">Acceuille</a></li>
+          <li><a href="#nos-cafes">Nos Cafés</a></li>
+          <li><a href="#contact-section">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="burger-menu">
+        <img src="assets/icones/icons8-menu-100.png" alt="burger menu" />
+      </div>
+    </header>
+    <!-------Hero section------>
+    <section class="hero-section" id="hero-section">
+      <h1>
+        "Le réveil authentique,du grain <br />
+        à votre tasse."
+      </h1>
+      <div class="div-btn">
+        <button class="btn">En savoir plus</button>
+      </div>
+    </section>
+    <!-----Nos Cafes section----->
+    <section class="nos-cafes" id="nos-cafes">
+      <h2>Nos Cafés</h2>
+
+      <!-----Les choix de cafes---->
+      <div class="choix-cafes">
+        <div class="box">
+          <img src="assets/images/grains-cafe.jpg" alt="cafe en poudre" />
+          <div class="box-text">
+            <h3>L'Intense</h3>
+            <p>Un café de caractère aux notes profondes de cacao amer. Sa force brute et sa texture onctueuse offrent une longueur en bouche exceptionnelle pour un réveil dynamique.</p>
+            <button class="btn">Commander</button>
+          </div>
+          <img
+            src="assets/icones/icons8-coeur-jaune-48.png"
+            alt="icone coeur jaune"
+            class="yellow-heart"
+          />
+        </div>
+        <!---Box Doux-->
+        <div class="box">
+          <img src="assets/images/doux.webp" alt="cafe en poudre" />
+          <div class="box-text">
+            <h3>Le Doux</h3>
+            <p>Une alliance subtile de finesse et d’équilibre. Ses arômes délicats de noisette et sa légère acidité en font le compagnon idéal pour une pause caféine tout en douceur.</p>
+            <button class="btn">Commander</button>
+          </div>
+          <img
+            src="assets/icones/icons8-coeur-jaune-48.png"
+            alt="icone coeur jaune"
+            class="yellow-heart"
+          />
+        </div>
+        <!---Box Special Senegal--->
+        <div class="box">
+          <img src="assets/images/special-senegal.webp" alt="cafe en poudre" />
+          <div class="box-text">
+            <h3>Le Special Senegal</h3>
+            <p>Le goût authentique du café Touba, infusé au piment noir. Une recette traditionnelle aux saveurs épicées et boisées qui apporte une chaleur unique à chaque gorgée.</p>
+            <button class="btn">Commander</button>
+          </div>
+          <img
+            src="assets/icones/icons8-coeur-jaune-48.png"
+            alt="icone coeur jaune"
+            class="yellow-heart"
+          />
+        </div>
+      </div>
+      <!-----Nos Packs----->
+      <div class="nos-packs">
+        <h2>Packs Découverte</h2>
+        <div class="Packs">
+          <div class="pack-box">
+            <h3>Mixte</h3>
+            <ul>
+              <li>1 pot de café intense de 1kg</li>
+              <li>1 kg de café Doux</li>
+              <li>1kg de café special sénégal</li>
+    
+            </ul>
+            <p>
+              Un pack parfait pour découvrir nos trois variétes de cafés le tout
+              à
+              <span>12.999 FCFA</span>.
+            </p>
+            <button class="btn">Commander</button>
+          </div>
+          <div class="pack-box">
+            <h3>Spécial</h3>
+            <ul>
+              <li>2,5kg de café intense</li>
+              <li>1.5kg de café Doux</li>
+              <li>2kg de café special sénégal</li>
+            </ul>
+            <p>
+               Pack amateur le tout à
+              <span>24.999 FCFA</span>, Livraison offerte partout au sénégal!</p>
+            </p>
+            <button class="btn">Commander</button>
+            <img src="assets/icones/icons8-insigne-premium-48.png" alt="icone premium" class="icon-premium">
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-----Section Contact------>
+    <section class="contact-section" id="contact-section">
+      <h2>Contactez-nous</h2>
+     <p>Une question sur la mouture idéale pour votre cafetière ? On vous répond avec plaisir.</p>
+     <div class="contact-form">
+      <h3>Formulaire de contact</h3>
+       <form action="">
+        <label for="name">Nom:</label>
+        <input type="text" name="name" id="name" placeholder="Moussa Diakhaté" required>
+        <label for="email">Email:</label>
+        <input type="email" name="email" id="email" placeholder="diakhatemoussa@gmail.com" required>
+        <label for="object">Objet:</label>
+        <input type="text" name="object" id="object" placeholder="Je veux commander." required>
+        <label for="message">Message:</label>
+        <textarea name="message" id="message" placeholder="Votre message ici ....!"></textarea>
+        <button class="btn" type="submit">Envoyer</button>
+       </form>
+     </div>
+     <div class="contact-infos">
+      <h3>Nos coordonnées</h3>
+      <div class="infos-location">
+       <div class="location">
+       <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4850.402310953511!2d-17.35955114777097!3d14.772774597597408!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xec10b0da7cf0f8d%3A0xfd85939510a5f11e!2zWWV1bWJldWwsIFPDqW7DqWdhbA!5e0!3m2!1sfr!2sma!4v1771948409495!5m2!1sfr!2sma" width="400" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+       </div>
+       <div class="infos">
+        <p> <span class="span-infos">Informations de contact:</span></p>
+        <p>Adresse: 123 Rue du Café, Dakar, Sénégal</p>
+      <p>Téléphone: +221 33 888 88 88</p>
+      <p>Email: contact@monsitecafe.sn</p>
+      <p>Horaires: Lundi - Samedi: 8h - 18h</p>
+       </div>
+      </div>
+     </div>
+    </section>
+    <footer>
+      <div class="social-media">
+        <ul>
+          <li><a href="#"><i class="fa-brands fa-facebook"></i>Facebook</a></li>
+          <li><a href="#"><i class="fa-brands fa-instagram"></i>Instagram</a></li>
+          <li><a href="#"><i class="fa-brands fa-whatsapp"></i>WhatsApp</a></li>
+        </ul>
+      </div>
+      <p>&copy; 2026 <span class="footer-logo">Café D'Or</span>. Tous droits réservés.</p>
+    </footer>
+    <script src="scripts/script.js"></script>
+  </body>
+</html>
